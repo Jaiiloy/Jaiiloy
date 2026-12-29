@@ -84,7 +84,7 @@ Replace the editable entries above with your own experience and achievements.
 | **Academic Contest C Language** | 2026 |
 | **Intercollegiate Programming Contest** | 2026 |
 -->
-
+<!--
 <br>
 <br>
 <p align="center" style="margin:0; padding:0;">
@@ -94,3 +94,4 @@ Replace the editable entries above with your own experience and achievements.
   <br>
   "It feels like I haven't achieved success yet."
 </p>
+-->
